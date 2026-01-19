@@ -1,0 +1,1 @@
+{"version":3,"file":"RoomDataset.js","sourceRoot":"","sources":["../../../src/DataSet/RoomDataset.ts"],"names":[],"mappings":";;;AAKA,MAAa,WAAW;IAChB,IAAI,GAAW,MAAM,CAAC;IACtB,cAAc,CAAiB;IAC/B,KAAK,CAAS;IAErB,YAAY,KAAa,EAAE,cAA8B;QACxD,IAAI,CAAC,KAAK,GAAG,KAAK,CAAC;QACnB,IAAI,CAAC,cAAc,GAAG,cAAc,CAAC;IACtC,CAAC;IACM,UAAU;QAChB,OAAO,IAAI,CAAC,KAAK,CAAC;IACnB,CAAC;CACD;AAZD,kCAYC"}
